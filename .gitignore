@@ -1,0 +1,22 @@
+# Binary files
+*.exe
+*.o
+*.out
+*.app
+*.bin
+
+# Build directories
+build/
+bin/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Project files
+sinhvien.dat
+test_output.txt
+raii_test.txt
+students.bin
